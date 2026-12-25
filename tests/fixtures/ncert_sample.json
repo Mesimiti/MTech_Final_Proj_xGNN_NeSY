@@ -1,0 +1,22 @@
+{
+  "concepts": [
+    {
+      "concept_id": "MATH_06_RATIOS",
+      "labels": {"en": "Ratios", "hi": "अनुपात"},
+      "aliases": {"en": ["ratio and proportion"], "hi": ["अनुपात और समानुपात"]},
+      "prerequisites": []
+    },
+    {
+      "concept_id": "SCI_08_FORCE",
+      "labels": {"en": "Force and Pressure", "hi": "बल तथा दाब"},
+      "aliases": {"en": ["force"], "hi": ["बल"]},
+      "prerequisites": ["MATH_06_RATIOS"]
+    },
+    {
+      "concept_id": "SCI_10_OHMS_LAW",
+      "labels": {"en": "Ohm's Law", "hi": "ओम का नियम"},
+      "aliases": {"hi": ["ओम का नियम"]},
+      "prerequisites": ["SCI_08_FORCE"]
+    }
+  ]
+}
