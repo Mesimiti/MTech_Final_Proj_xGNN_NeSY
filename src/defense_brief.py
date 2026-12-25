@@ -43,3 +43,11 @@ def build_readiness_snapshot(
         "eligible_next": eligible_next_concepts(dag, mastered_concepts),
         "coverage_gaps": coverage_gaps,
     }
+
+if __name__ == "__main__":
+    default_fixture = Path("tests/fixtures/ncert_sample.json")
+    snapshot = build_readiness_snapshot(
+        default_fixture,
+        mastered_concepts=["MATH_06_RATIOS"],
+    )
+    print(json.dumps(snapshot, ensure_ascii=False, indent=2))
