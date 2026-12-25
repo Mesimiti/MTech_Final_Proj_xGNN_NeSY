@@ -8,4 +8,8 @@ def test_readiness_snapshot_fixture():
     assert snap["node_count"] == 3
     assert snap["edge_count"] == 2
     assert snap["eligible_next"] == ["SCI_08_FORCE"]
-    assert "MATH_06_RATIOS" not in snap["coverage_gaps"]
+    assert snap["coverage_gaps"] == {
+        "MATH_06_RATIOS": ["mr"],
+        "SCI_08_FORCE": ["mr"],
+        "SCI_10_OHMS_LAW": ["mr"],
+    }
