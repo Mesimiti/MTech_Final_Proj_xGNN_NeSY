@@ -33,3 +33,7 @@ def render_defense_handout(
         f"- Coverage Gaps: {snap['coverage_gaps']}",
     ]
     return "\n".join(lines) + "\n"
+
+if __name__ == "__main__":
+    sample = Path("tests/fixtures/ncert_sample.json")
+    print(render_defense_handout(sample), end="")
