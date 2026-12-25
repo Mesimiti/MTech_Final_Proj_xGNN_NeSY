@@ -10,3 +10,4 @@ def test_defense_docs_contain_required_sections():
     assert "## 6. Embodiments & Claims Hooks" in form2
     assert "## Live 90-Second Defense Verification" in outline
     assert "python -m src.pipeline" in outline
+    assert "Smriti AI" not in form2 and "Smriti AI" not in outline
