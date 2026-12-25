@@ -12,3 +12,8 @@
 6. Prerequisite Gating (src/gating.py): Topological eligibility filtering.
 7. Verification & CI: 6 passing deterministic fixture tests; zero raw dataset bloat in Git.
 8. IP & Phase 2 Plan: Form 2 provisional draft, Colab-backed full KT/GNN runs, Summer 2027 PAL integration.
+
+## Live 90-Second Defense Verification
+1. Run deterministic suite: `python -m pytest -q` (17 tests, ~1.2s).
+2. Run readiness snapshot: `python -c "import json; from pathlib import Path; from src.defense_brief import build_readiness_snapshot; print(json.dumps(build_readiness_snapshot(Path('tests/fixtures/ncert_sample.json'), mastered_concepts=['MATH_06_RATIOS']), ensure_ascii=False, indent=2))"`
+3. Run bilingual gating pipeline: `python -m src.pipeline`
